@@ -3,6 +3,7 @@ As a DevOps engineer, you often need to interact with APIs to fetch data, monito
 
 In this task, you’ll write a Python script that fetches and displays open issues from a GitHub repository.
 
+
 ## Task
 
 Write a Python script that:
